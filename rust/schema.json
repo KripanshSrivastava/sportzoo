@@ -1,0 +1,152 @@
+{
+  "business_settings": {
+    "brand": "text",
+    "tagline": "text",
+    "short_tagline": "text",
+    "description": "text",
+    "owner_name": "text",
+    "phone": "text",
+    "whatsapp": "text",
+    "email": "text",
+    "office_address": "text",
+    "primary_city": "text",
+    "service_area": "text",
+    "map_url": "text",
+    "business_hours": "text",
+    "logo_url": "text",
+    "legal_name": "text",
+    "response_promise": "text",
+    "linkedin_url": "text",
+    "instagram_url": "text",
+    "facebook_url": "text",
+    "youtube_url": "text",
+    "google_business_url": "text",
+    "google_rating": "text",
+    "google_review_count": "text"
+  },
+  "case_studies": {
+    "slug": "text",
+    "title": "text",
+    "category": "text",
+    "client_descriptor": "text",
+    "summary": "text",
+    "challenge": "text",
+    "solution": "text",
+    "execution": "text",
+    "outcomes": "text[]",
+    "testimonial_quote": "text",
+    "testimonial_attribution": "text",
+    "cover_image_url": "text",
+    "published": "boolean",
+    "sort_order": "int",
+    "gallery_media_urls": "text[]"
+  },
+  "gallery_images": {
+    "category": "text",
+    "image_url": "text",
+    "sort_order": "int"
+  },
+  "events": {
+    "slug": "text",
+    "title": "text",
+    "city": "text",
+    "venue": "text",
+    "event_date": "date",
+    "event_time": "text",
+    "description": "text",
+    "cover_image_url": "text",
+    "price": "numeric",
+    "currency": "text",
+    "capacity": "int",
+    "registration_open": "boolean",
+    "published": "boolean",
+    "sort_order": "int",
+    "gallery_media_urls": "text[]"
+  },
+  "event_registrations": {
+    "event_id": "uuid",
+    "full_name": "text",
+    "email": "text",
+    "phone": "text",
+    "company_name": "text",
+    "attendee_count": "int",
+    "notes": "text",
+    "amount": "numeric",
+    "currency": "text",
+    "payment_status": "text",
+    "payment_provider": "text",
+    "payment_reference": "text"
+  },
+  "service_categories": {
+    "slug": "text",
+    "name": "text",
+    "h1": "text",
+    "intro": "text",
+    "meta_title": "text",
+    "meta_description": "text",
+    "hero_image_url": "text",
+    "published": "boolean",
+    "sort_order": "int"
+  },
+  "service_pages": {
+    "slug": "text",
+    "category": "text",
+    "name": "text",
+    "h1": "text",
+    "meta_title": "text",
+    "meta_description": "text",
+    "intro": "text[]",
+    "problems": "text[]",
+    "inclusions": "jsonb",
+    "process": "jsonb",
+    "benefits": "text[]",
+    "use_cases": "text[]",
+    "faqs": "jsonb",
+    "published": "boolean",
+    "sort_order": "int",
+    "hero_image_url": "text",
+    "gallery_image_urls": "text[]",
+    "body": "jsonb"
+  },
+  "cities": {
+    "slug": "text",
+    "name": "text",
+    "published": "boolean",
+    "sort_order": "int",
+    "hero_image_url": "text",
+    "gallery_media_urls": "text[]"
+  },
+  "page_blocks": {
+    "page_key": "text",
+    "blocks": "jsonb"
+  },
+  "google_reviews": {
+    "author": "text",
+    "rating": "int",
+    "text": "text",
+    "when_label": "text",
+    "sort_order": "int"
+  },
+  "blog_posts": {
+    "slug": "text",
+    "title": "text",
+    "description": "text",
+    "cluster": "text",
+    "cover_image_url": "text",
+    "body": "jsonb",
+    "related_service_path": "text",
+    "related_service_label": "text",
+    "date_published": "date",
+    "date_modified": "date",
+    "published": "boolean",
+    "sort_order": "int"
+  },
+  "client_logos": {
+    "name": "text",
+    "logo_url": "text",
+    "sort_order": "int"
+  },
+  "hidden_pages": {
+    "path": "text"
+  }
+}

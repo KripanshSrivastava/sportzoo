@@ -1,0 +1,38 @@
+[
+  {
+    "path": "/about",
+    "label": "About"
+  },
+  {
+    "path": "/contact",
+    "label": "Contact"
+  },
+  {
+    "path": "/blog",
+    "label": "Blog (article index)"
+  },
+  {
+    "path": "/case-studies",
+    "label": "Our Work"
+  },
+  {
+    "path": "/gallery",
+    "label": "Gallery"
+  },
+  {
+    "path": "/events",
+    "label": "Events (listing)"
+  },
+  {
+    "path": "/request-a-quote",
+    "label": "Request a Quote"
+  },
+  {
+    "path": "/privacy-policy",
+    "label": "Privacy Policy"
+  },
+  {
+    "path": "/terms-and-conditions",
+    "label": "Terms & Conditions"
+  }
+]

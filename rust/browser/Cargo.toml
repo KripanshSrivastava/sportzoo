@@ -1,0 +1,17 @@
+[package]
+name="sportzoo_browser"
+version="0.2.0"
+edition="2024"
+[lib]
+crate-type=["cdylib"]
+[dependencies]
+wasm-bindgen="=0.2.130"
+js-sys="0.3"
+serde_json="1"
+web-sys={version="0.3",features=["Blob","DomRect","CssStyleDeclaration","Document","Element","Event","EventTarget","Node","NodeList","Window","HtmlInputElement","HtmlTextAreaElement","Storage","Location","UrlSearchParams","HtmlElement","HtmlFormElement","DragEvent","DataTransfer","DomTokenList","KeyboardEvent","HtmlSelectElement","File","FileList","FormData","Request","RequestInit","Response"]}
+wasm-bindgen-futures="0.4"
+[profile.release]
+opt-level="s"
+lto=true
+strip="debuginfo"
+

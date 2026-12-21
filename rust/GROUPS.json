@@ -1,0 +1,72 @@
+[
+  {
+    "heading": "Set up once",
+    "items": [
+      {
+        "href": "/admin/settings",
+        "title": "Business Info",
+        "desc": "Name, phone, WhatsApp, email, address, hours, logo, social links, Google rating — used everywhere on the site."
+      },
+      {
+        "href": "/admin/reviews",
+        "title": "Google Reviews",
+        "desc": "The rating, review count and review quotes shown on the homepage and in the footer."
+      },
+      {
+        "href": "/admin/logos",
+        "title": "Client Logos",
+        "desc": "The company logos in the “Companies that trust our work” banner. Upload each logo + name in one place."
+      }
+    ]
+  },
+  {
+    "heading": "Pages & layout",
+    "items": [
+      {
+        "href": "/admin/pages",
+        "title": "Pages",
+        "desc": "Home, About, Contact and the original category pages. Add / reorder / hide sections and edit their text and photos."
+      },
+      {
+        "href": "/admin/categories",
+        "title": "Categories",
+        "desc": "The top-level service groups and their nav dropdowns. Create, rename, reorder, hide or delete a category."
+      },
+      {
+        "href": "/admin/service-pages",
+        "title": "Service Pages",
+        "desc": "The individual service pages, grouped by category. Assign each page to a category here."
+      },
+      {
+        "href": "/admin/cities",
+        "title": "Cities",
+        "desc": "The city landing pages (e.g. /corporate-event-management/gurugram)."
+      }
+    ]
+  },
+  {
+    "heading": "Content",
+    "items": [
+      {
+        "href": "/admin/case-studies",
+        "title": "Our Work",
+        "desc": "Case studies shown on the Our Work page and the homepage."
+      },
+      {
+        "href": "/admin/blog",
+        "title": "Blog",
+        "desc": "Articles at /blog — create, edit, publish, and add cover photos."
+      },
+      {
+        "href": "/admin/events",
+        "title": "Events",
+        "desc": "Event listings with optional paid registration, plus the sign-up list for each."
+      },
+      {
+        "href": "/admin/gallery",
+        "title": "Gallery",
+        "desc": "Photos on the public Gallery page, grouped by category."
+      }
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /thank-you
+
+Host: https://elephantcorporate.app
+Sitemap: https://elephantcorporate.app/sitemap.xml

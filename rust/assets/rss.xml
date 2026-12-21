@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Elephant Corporate Blog</title>
+    <link>https://elephantcorporate.app/blog</link>
+    <description>Corporate event planning, artist booking, and venue selection resources from Elephant Corporate.</description>
+    <language>en-in</language>
+    
+    <item>
+      <title>How to Plan a Successful Corporate Offsite: A Step-by-Step Guide</title>
+      <link>https://elephantcorporate.app/blog/how-to-plan-a-successful-corporate-offsite</link>
+      <guid>https://elephantcorporate.app/blog/how-to-plan-a-successful-corporate-offsite</guid>
+      <description>A practical, step-by-step guide to planning a corporate offsite that actually achieves its objective — from setting goals to choosing a venue to measuring success.</description>
+      <pubDate>Tue, 10 Feb 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Corporate Annual Day Planning Checklist: 10 Things to Confirm Before the Big Day</title>
+      <link>https://elephantcorporate.app/blog/corporate-annual-day-planning-checklist</link>
+      <guid>https://elephantcorporate.app/blog/corporate-annual-day-planning-checklist</guid>
+      <description>A practical checklist covering venue, program, guest logistics, and vendor coordination for planning a corporate annual day that runs smoothly.</description>
+      <pubDate>Tue, 17 Feb 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Choose a Corporate Event Venue (Without Regretting It Later)</title>
+      <link>https://elephantcorporate.app/blog/how-to-choose-a-corporate-event-venue</link>
+      <guid>https://elephantcorporate.app/blog/how-to-choose-a-corporate-event-venue</guid>
+      <description>A practical framework for shortlisting and verifying a corporate event venue — capacity, AV, access, and the questions most companies forget to ask before booking.</description>
+      <pubDate>Tue, 24 Feb 2026 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
