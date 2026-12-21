@@ -2,7 +2,6 @@ import { ImageResponse } from "next/og";
 import { siteConfig } from "@/config/site";
 
 export const runtime = "nodejs";
-export const contentType = "image/png";
 
 export async function GET() {
   return new ImageResponse(

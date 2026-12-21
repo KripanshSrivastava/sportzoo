@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { buildWhatsAppLink } from "@/lib/whatsapp";
@@ -66,7 +67,7 @@ export function MobileStickyBar() {
         </svg>
         WhatsApp
       </a>
-      <a
+      <Link
         href="/request-a-quote"
         data-cta="quote"
         data-location="sticky-bar"
@@ -79,7 +80,7 @@ export function MobileStickyBar() {
           <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8" />
         </svg>
         Get Quote
-      </a>
+      </Link>
     </div>
   );
 }

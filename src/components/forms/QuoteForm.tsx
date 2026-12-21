@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { FormEvent, useState } from "react";
 import { useRouter } from "next/navigation";
 import { leadFormDefaults, leadFormSchema, serviceOptions, budgetOptions, LeadFormValues } from "@/lib/leadSchema";
@@ -265,9 +266,9 @@ export function QuoteForm({ defaultService, sourcePage }: { defaultService?: str
           />
           I agree to be contacted by Elephant Corporate about my enquiry and consent to my information being processed
           as described in the{" "}
-          <a href="/privacy-policy" className="underline">
+          <Link href="/privacy-policy" className="underline">
             Privacy Policy
-          </a>
+          </Link>
           . *
         </label>
         {errors.consent && (
