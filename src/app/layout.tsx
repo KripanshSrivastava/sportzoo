@@ -9,6 +9,7 @@ import { NavProvider } from "@/components/providers/NavProvider";
 import { SiteChrome } from "@/components/layout/SiteChrome";
 import { JsonLd, organizationJsonLd, websiteJsonLd } from "@/components/seo/JsonLd";
 import { AnalyticsScripts } from "@/components/seo/AnalyticsScripts";
+import { WebMcp } from "@/components/WebMcp";
 
 const barlow = Barlow({
   variable: "--font-barlow",
@@ -55,6 +56,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
             <JsonLd data={organizationJsonLd(settings)} />
             <JsonLd data={websiteJsonLd(settings)} />
             <AnalyticsScripts />
+            <WebMcp />
             <SiteChrome>{children}</SiteChrome>
           </NavProvider>
         </SiteConfigProvider>

@@ -16,6 +16,13 @@ const nextConfig: NextConfig = {
     return [
       { source: "/:path*", headers: securityHeaders },
       {
+        source: "/",
+        headers: [
+          { key: "Link", value: '</llms.txt>; rel="describedby"; type="text/plain", </markdown>; rel="alternate"; type="text/markdown", </.well-known/mcp/server-card.json>; rel="service-desc"; type="application/json"' },
+          { key: "Vary", value: "Accept" },
+        ],
+      },
+      {
         // Hashed build assets never change — cache them forever.
         source: "/_next/static/:path*",
         headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],

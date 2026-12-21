@@ -3,19 +3,24 @@ import type { BusinessSettings } from "@/lib/businessSettings";
 
 export function JsonLd({ data }: { data: Record<string, unknown> }) {
   return (
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }} />
   );
 }
 
 export function organizationJsonLd(settings: BusinessSettings) {
   return {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
+    "@type": "Organization",
     "@id": `${siteConfig.url}/#organization`,
     name: settings.brand,
     legalName: settings.legalName || siteConfig.legalName,
     url: siteConfig.url,
     description: settings.description,
+    logo: settings.logoUrl?.startsWith("https://") ? settings.logoUrl : siteConfig.url + "/images/logo.jpg",
+    image: siteConfig.url + "/og-default",
+    telephone: settings.phone,
+    email: settings.email,
+    areaServed: { "@type": "Country", name: "India" },
     address: {
       "@type": "PostalAddress",
       streetAddress: settings.officeAddress,
@@ -36,7 +41,7 @@ export function organizationJsonLd(settings: BusinessSettings) {
       settings.facebookUrl,
       settings.youtubeUrl,
       settings.googleBusinessUrl,
-    ].filter(Boolean),
+    ].filter(url => /^https?:\/\//i.test(url)),
   };
 }
 
